@@ -1,0 +1,15 @@
+Memoria Reminders
+Copyright (c) 2026 Ethan
+
+This product includes and derives from Memoria, an Obsidian plugin by zololiu,
+licensed under the MIT License.
+
+  Upstream project: https://github.com/i-iooi-i/obsidian-memoria
+  Original license: see licenses/memoria-LICENSE (MIT, Copyright (c) 2026 zololiu)
+
+The plugin UI and CSS are adapted from Memoria, and the memo experience is
+rebuilt on the same YYYY.md storage format. This is an independent project and
+is not affiliated with or endorsed by the original author.
+
+The original Memoria MIT license and copyright notice are retained verbatim in
+licenses/memoria-LICENSE, as required by the MIT License.

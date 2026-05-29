@@ -1,0 +1,10 @@
+{
+  "id": "memoria-reminders",
+  "name": "Memoria Reminders",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Memoria-compatible Markdown memo foundation with guarded Apple Reminders sync.",
+  "author": "Ethan",
+  "authorUrl": "https://github.com/ethuh/obsidian-memoria-reminders",
+  "isDesktopOnly": false
+}
