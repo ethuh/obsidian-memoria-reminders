@@ -1,5 +1,7 @@
 # Memoria Reminders
 
+**English** | [中文](README.zh-CN.md)
+
 Memoria Reminders is an Obsidian plugin that keeps the Memoria memo experience and adds opt-in two-way Apple Reminders sync through a local macOS companion app (Obsidian ⇄ macOS Reminders ⇄ iCloud/iOS). Your memos stay as plain Markdown in your vault; the Reminders bridge is entirely optional and runs locally on your Mac.
 
 ## Features
